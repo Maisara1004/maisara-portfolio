@@ -1,0 +1,380 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        linear-gradient(
+            135deg,
+            #e9ddec,
+            #f5e4eb,
+            #dcd5ed
+        );
+    color: #392d3d;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.profile-page {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+    padding: 0 35px;
+    overflow: hidden;
+}
+
+
+
+.header {
+    width: 100%;
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #444444;
+}
+
+.back-home {
+    color: #69536f;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    color: #b17e9b;
+}
+
+.chapter-label {
+    color: #302c2c;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 1fr 100px 1fr;
+    gap: 25px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+    align-items: stretch;
+}
+
+
+
+.left-section {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+
+.introduction {
+    padding: 15px 5px 20px;
+}
+
+.small-label {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #302c2c;
+}
+
+.introduction h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 4vw, 48px);
+    letter-spacing: 2px;
+    margin: 15px 0;
+}
+
+.introduction p {
+    color: #131212;
+    font-size: 12px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.left-image {
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+}
+
+.left-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: 0.6s;
+    overflow: hidden;
+    border: 8px solid
+    	rgba(255,255,255,0.55);
+    box-shadow:
+    	0 10px 25px
+    	rgba(56,40,60,0.2);
+    z-index: 2;
+}
+
+.left-image img:hover {
+    transform: scale(1.04);
+}
+
+
+
+.vertical-name {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+    overflow: hidden;
+}
+
+.vertical-name span {
+    font-family: Arial, sans-serif;
+    font-size: clamp(45px, 6vw, 75px);
+    font-weight: 900;
+    line-height: 0.95;
+    color: transparent;
+    -webkit-text-stroke: 1px #c285a4a4;
+    transition: 0.3s;
+}
+
+.vertical-name span:hover {
+    color: #000000f3;
+}
+
+
+
+.right-section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.right-image {
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+}
+
+.right-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: 0.6s;
+    overflow:hidden;
+    border: 8px solid
+    	rgba(255,255,255,0.55);
+    box-shadow:
+    	0 10px 25px
+       	rgba(56,40,60,0.2);
+        z-index: 2;
+}
+
+.right-image img:hover {
+    transform: scale(1.04);
+}
+
+
+
+.footer {
+    text-align: center;
+    letter-spacing: 2px;
+    padding: 25px 10px 30px;
+}
+
+.footer-line {
+    width: 100%;
+    height: 1px;
+    letter-spacing: 2px;
+    background: #555555;
+    margin-bottom: 22px;
+}
+
+.footer p {
+    font-size: 10px;
+    font-weight: lighter;
+    letter-spacing: 2px;
+}
+
+.footer span {
+    display: block;
+    font-size: 11px;
+    font-weight: lighter;
+    color: #999999;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+
+
+@media screen and (max-width: 850px) {
+
+    .profile-page {
+        padding: 0 22px;
+    }
+
+    .profile-layout {
+        grid-template-columns: 1fr 65px 1fr;
+        gap: 15px;
+    }
+
+    .vertical-name span {
+        font-size: 48px;
+    }
+
+    .left-image {
+        height: 350px;
+    }
+
+    .right-image {
+        height: 350px;
+    }
+
+}
+
+
+
+@media screen and (max-width: 600px) {
+
+    .profile-page {
+        padding: 0 16px;
+    }
+
+    .header {
+        min-height: 65px;
+    }
+
+    .back-home {
+        font-size: 8px;
+        letter-spacing: 0.5px;
+    }
+
+    .chapter-label {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+
+
+    .profile-layout {
+        grid-template-columns: 1fr 55px 1fr;
+        gap: 9px;
+        padding-top: 20px;
+    }
+
+
+
+    .introduction {
+        padding: 5px 0 10px;
+    }
+
+    .small-label {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .introduction h1 {
+        font-size: 25px;
+        margin: 10px 0;
+    }
+
+    .introduction p {
+        font-size: 9px;
+        line-height: 1.7;
+    }
+
+
+
+    .left-image {
+        height: 260px;
+    }
+
+    .right-image {
+        height: 300px;
+    }
+
+
+
+    .vertical-name {
+        gap: 5px;
+    }
+
+    .vertical-name span {
+        font-size: clamp(32px, 8vw, 43px);
+    }
+
+
+
+    .right-section {
+        gap: 20px;
+    }
+
+    .personal-information h2 {
+        font-size: 17px;
+        letter-spacing: 1px;
+        margin-bottom: 12px;
+    }
+
+    .information-list {
+        gap: 10px;
+    }
+
+    .information-list p {
+        font-size: 9px;
+        line-height: 1.6;
+    }
+
+
+
+    .footer {
+        padding: 20px 5px 25px;
+    }
+
+    .footer p {
+        font-size: 9px;
+    }
+
+    .footer span {
+        font-size: 7px;
+        line-height: 1.8;
+    }
+
+}
+
+
+
+@media screen and (max-width: 360px) {
+
+    .profile-layout {
+        grid-template-columns: 1fr 40px 1fr;
+        gap: 6px;
+    }
+
+    .vertical-name span {
+        font-size: 30px;
+    }
+
+    .introduction h1 {
+        font-size: 21px;
+    }
+
+    .introduction p,
+    .information-list p {
+        font-size: 8px;
+    }
+
+}

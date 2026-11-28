@@ -1,0 +1,304 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-image: url(images/bgwall_2.jpg);
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+
+.website-container {
+    width: 94%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+
+
+.top-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+
+    padding: 25px 5px;
+    position: relative;
+}
+
+.back-home {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    color: #d4d0d0;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    color: #1f1e1e;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 25px;
+    letter-spacing: 5px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    color: #d4d0d0;
+}
+
+.chapter-label {
+    text-align: right;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    color: #d4d0d0;
+}
+
+
+
+.family-container {
+    margin: 10px 0 35px;
+}
+
+
+
+.family-frame {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    min-height: 570px;
+    border: 2px solid #777777;
+    border-radius: 28px;
+    padding: 30px;
+    gap: 35px;
+    background-image: url(images/bgwall_3.jpg);
+    background-size: cover;
+}
+
+
+
+.family-image {
+    width: 100%;
+    min-height: 500px;
+    border: 2px solid #777777;
+    border-radius: 18px;
+    overflow: hidden;
+    background-color: #252525;
+}
+
+.family-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+
+.family-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 15px 5px;
+}
+
+
+
+.small-heading {
+    width: fit-content;
+    padding: 13px 35px;
+    margin-bottom: 35px;
+    border: 1.5px solid #999999;
+    border-radius: 40px;
+    background-color: #292929;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-align: center;
+    color: #e5e5e5;
+}
+
+
+
+.family-content h2 {
+    font-size: clamp(40px, 5vw, 70px);
+    line-height: 0.95;
+    font-weight: 800;
+    color: #d0d0d0;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+
+
+.family-description {
+    max-width: 520px;
+    font-size: 15px;
+    line-height: 1.65;
+    color: #d4d0d0;
+    text-align: justify;
+}
+
+
+
+.footer {
+    text-align: center;
+    padding: 25px 10px 30px;
+    border-top: 1px solid #444444;
+    color: #d4d0d0;
+}
+
+.footer p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin: 7px 0;
+}
+
+
+
+@media screen and (max-width: 850px) {
+
+    .family-frame {
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 25px;
+        padding: 22px;
+        min-height: 480px;
+    }
+
+    .family-image,
+    .family-image img {
+        min-height: 430px;
+    }
+
+    .family-content h2 {
+        font-size: 48px;
+    }
+
+    .family-description {
+        font-size: 13px;
+    }
+
+    .small-heading {
+        font-size: 11px;
+        padding: 11px 20px;
+        margin-bottom: 25px;
+    }
+
+}
+
+
+
+@media screen and (max-width: 600px) {
+
+    .top-header {
+        grid-template-columns: 1fr 1fr;
+        row-gap: 18px;
+
+        padding: 22px 5px;
+    }
+
+    .back-home {
+        font-size: 9px;
+    }
+
+    .chapter-label {
+        font-size: 9px;
+    }
+
+    .page-title {
+        grid-column: 1 / 3;
+        grid-row: 2;
+        font-size: 23px;
+        letter-spacing: 5px;
+    }
+
+
+    .family-container {
+        margin-top: 5px;
+    }
+
+    .family-frame {
+        grid-template-columns: 1fr;
+        padding: 18px;
+        gap: 25px;
+        min-height: auto;
+        border-radius: 20px;
+    }
+
+
+    .family-image {
+        min-height: 350px;
+    }
+
+    .family-image img {
+        min-height: 350px;
+        max-height: 450px;
+    }
+
+
+    .family-content {
+        padding: 10px 5px 20px;
+    }
+
+    .small-heading {
+        margin-bottom: 22px;
+        font-size: 10px;
+    }
+
+    .family-content h2 {
+        font-size: 48px;
+        margin-bottom: 20px;
+    }
+
+    .family-description {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+
+    .footer {
+        padding: 22px 10px;
+    }
+
+    .footer p {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+
+}
+
+
+
+@media screen and (max-width: 380px) {
+
+    .family-frame {
+        padding: 13px;
+    }
+
+    .family-image,
+    .family-image img {
+        min-height: 280px;
+    }
+
+    .family-content h2 {
+        font-size: 40px;
+    }
+
+    .family-description {
+        font-size: 12px;
+    }
+
+}

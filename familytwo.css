@@ -1,0 +1,308 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-image: url(images/bgwall_2.jpg);
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+
+.family-container {
+    width: 94%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-top: 15px;
+}
+
+
+.back-home {
+    display: inline-block;
+    color: #e8e1df;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    color: #c9a88c;
+}
+
+
+.family-hero {
+    position: relative;
+    display: grid;
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+    width: 100%;
+    height: 650px;
+    overflow: hidden;
+    background-color: #303b3c;
+    box-shadow:
+        0 15px 35px
+        rgba(0,0,0,0.25);
+}
+
+
+.family-panel {
+    position: relative;
+    display: block;
+    height: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border-right:
+        2px solid
+        rgba(255,255,255,0.12);
+    z-index: 1;
+}
+
+
+.family-panel img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.6s ease;
+}
+
+
+.panel-one img {
+    object-position: center;
+}
+
+.panel-two img {
+    object-position: center 30%;
+}
+
+.panel-three img {
+    object-position: center 45%;
+}
+
+.panel-four img {
+    object-position: center;
+}
+
+.panel-five img {
+    object-position: center 35%;
+}
+
+.panel-six img {
+    object-position: center;
+}
+
+
+.family-panel:hover img {
+    transform: scale(1.04);
+}
+
+
+.image-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(12,20,23,0.15),
+            rgba(12,20,23,0.20),
+            rgba(12,20,23,0.45)
+        );
+    z-index: 2;
+    pointer-events: none;
+}
+
+
+.family-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    text-align: center;
+    z-index: 3;
+    pointer-events: none;
+}
+
+
+.chapter-label {
+    display: block;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    color: #e7d5c8;
+    margin-bottom: 15px;
+}
+
+
+.family-content h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(55px, 10vw, 115px);
+    font-weight: normal;
+    letter-spacing: 15px;
+    color: #ffffff;
+    line-height: 1.1;
+    text-shadow:
+        0 3px 15px
+        rgba(0,0,0,0.3);
+}
+
+
+.family-content h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(13px, 2vw, 21px);
+    font-weight: normal;
+    letter-spacing: 1px;
+    color: #ffffff;
+    margin-top: 5px;
+}
+
+
+.family-content p {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #f1e9e4;
+    margin-top: 18px;
+}
+
+
+.family-line {
+    width: 65px;
+    height: 1px;
+    background-color: #e5c7ac;
+    margin: 25px auto;
+}
+
+
+.family-signature {
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: #f0d9c6;
+}
+
+
+.bottom-caption {
+    position: absolute;
+    bottom: 22px;
+    left: 25px;
+    right: 25px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    z-index: 3;
+    color: #ffffff;
+    font-size: 9px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    pointer-events: none;
+}
+
+
+.family-footer {
+    text-align: center;
+    padding: 23px 10px;
+    color: #e8dee8;
+}
+
+.family-footer p {
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin: 5px 0;
+}
+
+
+@media screen and (max-width: 850px) {
+    .family-hero {
+        height: 580px;
+    }
+
+    .family-content h1 {
+        font-size: 75px;
+        letter-spacing: 10px;
+    }
+
+    .family-content h2 {
+        font-size: 16px;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    .family-container {
+        width: 94%;
+    }
+
+    .family-hero {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+        grid-template-rows:
+            repeat(2, 1fr);
+        height: 620px;
+    }
+
+    .family-panel {
+        min-height: 0;
+    }
+
+    .family-content {
+        width: 94%;
+    }
+
+    .family-content h1 {
+        font-size: 55px;
+        letter-spacing: 7px;
+    }
+
+    .family-content h2 {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .family-content p {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .chapter-label {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .family-signature {
+        font-size: 8px;
+        letter-spacing: 3px;
+    }
+
+    .bottom-caption {
+        bottom: 15px;
+        left: 12px;
+        right: 12px;
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+}
+
+
+@media screen and (max-width: 380px) {
+    .family-hero {
+        height: 550px;
+    }
+
+    .family-content h1 {
+        font-size: 43px;
+        letter-spacing: 5px;
+    }
+
+    .family-content h2 {
+        font-size: 12px;
+    }
+}
